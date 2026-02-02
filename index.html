@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Anshika ❤️</title>
+    <!-- Font link add kiya gaya hai -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-red: #ff4d6d;
+            --soft-pink: #ffccd5;
+            --deep-rose: #c9184a;
+            --gold: #d4af37;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #fff0f3 0%, #ffccd5 100%);
+            font-family: 'Poppins', sans-serif;
+            overflow: hidden;
+            touch-action: manipulation;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2.5rem;
+            border-radius: 40px;
+            box-shadow: 0 20px 50px rgba(255, 77, 109, 0.3);
+            text-align: center;
+            max-width: 450px;
+            width: 85%;
+            border: 3px solid white;
+            z-index: 10;
+            position: relative;
+            transition: all 0.5s ease;
+        }
+
+        .heart-main {
+            font-size: 4.5rem;
+            display: inline-block;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); filter: drop-shadow(0 0 0px #ff4d6d); }
+            50% { transform: scale(1.1); filter: drop-shadow(0 0 15px #ff4d6d); }
+            100% { transform: scale(1); filter: drop-shadow(0 0 0px #ff4d6d); }
+        }
+
+        h1 {
+            color: var(--deep-rose);
+            font-size: 1.8rem;
+            margin: 1rem 0;
+            line-height: 1.2;
+        }
+
+        .poetry-box {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 20px;
+            font-size: 0.95rem;
+            line-height: 1.4;
+        }
+
+        .btn-stack {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 2rem;
+            position: relative;
+            min-height: 120px;
+        }
+
+        button {
+            padding: 16px 35px;
+            font-size: 1.2rem;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            font-weight: 600;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        #yesBtn {
+            background: linear-gradient(45deg, var(--primary-red), var(--deep-rose));
+            color: white;
+            z-index: 100;
+        }
+
+        #noBtn {
+            background: #fdf2f4;
+            color: #888;
+            border: 1px solid #ffccd5;
+            position: relative;
+        }
+
+        .floating-emoji {
+            position: absolute;
+            pointer-events: none;
+            animation: fly 5s linear forwards;
+            z-index: 1;
+        }
+
+        @keyframes fly {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+
+        #successSection {
+            display: none;
+        }
+
+        .final-quote {
+            font-size: 1rem;
+            color: #c9184a;
+            margin-top: 25px;
+            font-style: italic;
+            line-height: 1.5;
+            animation: fadeIn 2s ease-in;
+        }
+
+        .signature {
+            position: absolute;
+            bottom: 20px;
+            font-size: 0.85rem;
+            color: #ff4d6d;
+            font-weight: 600;
+            letter-spacing: 1px;
+            opacity: 0.8;
+            z-index: 5;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card" id="mainCard">
+        <div id="askSection">
+            <div class="heart-main">🌸</div>
+            <h1>Anshika, Will You be My Valentine? 🥺</h1>
+            <div class="poetry-box">
+                "Since the day I met you,<br>
+                my life stopped asking what if and started believing in what is."
+            </div>
+            <p style="color: #333; font-weight: bold;">Do You love me? 👉🏻👈🏻❤️</p>
+            
+            <div class="btn-stack">
+                <button id="yesBtn" onclick="celebrate()">Haa, Bilkul! 🥰</button>
+                <button id="noBtn" onmouseover="handleNo()" onclick="handleNo()">Nahi</button>
+            </div>
+        </div>
+
+        <div id="successSection">
+            <div style="font-size: 5rem; margin-bottom: 1rem;">🌹👩‍❤️‍👨🌹</div>
+            <h1 style="color: #c9184a;">I Love You, Anshika! ❤️</h1>
+            <p style="font-size: 1.1rem; color: #ff4d6d;">I didn’t rush this question.<br>I waited till my heart was sure!</p>
+            
+            <div class="final-quote">
+                “Always yours, till the sun and moon stop taking turns,<br>
+                till forever learns how to end.”
+            </div>
+
+            <div style="font-size: 2rem; margin-top: 15px;">🙈🥰🥺</div>
+            <p style="margin-top: 20px; color: #888; font-size: 0.8rem;">(Waiting for your screenshot... 😉)</p>
+        </div>
+    </div>
+
+    <div class="signature">Created with love for ❤️ Anshika</div>
+
+    <script>
+        let clickCount = 0;
+        const noTexts = [
+            "Anshika, Are you sure?",
+            "Ek baar aur soch lo! 🥺",
+            "Mummy ko kya bolunga main? 😂",
+            "Dil mat todo mera... 💔",
+            "I'll start crying... 😭",
+            "Tumhe meri kasam, YES dabao!",
+            "Ab toh option hi nahi bacha! 😉"
+        ];
+
+        function handleNo() {
+            const noBtn = document.getElementById('noBtn');
+            const yesBtn = document.getElementById('yesBtn');
+            
+            // 1. Change text
+            if (clickCount < noTexts.length) {
+                noBtn.innerText = noTexts[clickCount];
+            } else {
+                noBtn.innerText = "Ab toh maan jao! 😂";
+            }
+
+            // 2. Make Yes button grow
+            clickCount++;
+            const newScale = 1 + (clickCount * 0.4);
+            yesBtn.style.transform = `scale(${newScale})`;
+            
+            // 3. Safe Movement Logic
+            const padding = 50;
+            const maxX = window.innerWidth - noBtn.offsetWidth - padding;
+            const maxY = window.innerHeight - noBtn.offsetHeight - padding;
+            
+            const x = Math.max(padding, Math.random() * maxX);
+            const y = Math.max(padding, Math.random() * maxY);
+            
+            noBtn.style.position = 'fixed';
+            noBtn.style.left = x + 'px';
+            noBtn.style.top = y + 'px';
+            noBtn.style.zIndex = '999';
+        }
+
+        function celebrate() {
+            document.getElementById('askSection').style.display = 'none';
+            document.getElementById('successSection').style.display = 'block';
+            
+            document.body.style.background = "radial-gradient(circle, #fff, #ffccd5)";
+            setInterval(createFloatingEmoji, 150);
+        }
+
+        function createFloatingEmoji() {
+            const emoji = document.createElement('div');
+            const list = ['❤️', '💖', 'Anshika', '🌹', '💕', '✨', '🌸', '👩‍❤️‍👨'];
+            emoji.classList.add('floating-emoji');
+            emoji.innerText = list[Math.floor(Math.random() * list.length)];
+            emoji.style.left = Math.random() * 100 + 'vw';
+            emoji.style.fontSize = (Math.random() * 20 + 20) + 'px';
+            emoji.style.color = "#ff4d6d";
+            emoji.style.top = "100vh";
+            emoji.style.animationDuration = (Math.random() * 2 + 3) + 's';
+            document.body.appendChild(emoji);
+            
+            setTimeout(() => { emoji.remove(); }, 5000);
+        }
+    </script>
+</body>
+</html>
+
